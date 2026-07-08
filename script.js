@@ -1,4 +1,9 @@
+import * as test from "./script2.js";
 
-for (let i = 0; i < 10; i++) {
-    console.log(i);
-}
+test.default();
+
+test.efunc1()
+
+test.efunc2();
+
+console.log(test.y)
