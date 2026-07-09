@@ -1,5 +1,4 @@
-Just a Github repository using pages to develop my foundations of HTML, CSS, JavaScript, and
-just some back-end server details.
+Just a Github repository using pages to develop my foundations of HTML, CSS, JavaScript, and just some back-end server details.
 
 1. What are imports/exports and how do they work, tldr stuff otherwise known as notes
 {
@@ -27,3 +26,21 @@ just some back-end server details.
     script.js is connected to index.html, but it can access scripts from script2.js from imports and exports
 }
 
+2. Node and npm what are they?
+{
+    First node, I guess it's just something you can do in the CML and run javascript files without using a browser
+
+    npm (node package manager) is a tool that is used to install and manage libraries for js
+
+    Starting with npm init, this sets up a package.json file
+    or alternatively, you can use npm init -y, which will create a package.json with default values
+    Realistically, you only need your name and the version; however, I think that everything else is good practice (?)
+
+    If a project, like this one, has a package.json file, when runnig npm install for the first time, it will download all the dependencies or the libraries used in the project onto the local machine and will check what was downloaded with package-lock.json to see if the same versions of each were downloaded, and to make sure it is the same version
+
+    It can be updated with npm update and installs
+
+    package.json just ensures that everyone who works on a project will have all the dependencies required to work on the project, and the right versions at that
+
+    when importing libraries, dotenv in my case, you can only import it in a file not being used on the front end (html), and the server is run with node
+}
