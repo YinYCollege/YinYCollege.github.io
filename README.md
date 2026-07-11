@@ -43,4 +43,17 @@ Just a Github repository using pages to develop my foundations of HTML, CSS, Jav
     package.json just ensures that everyone who works on a project will have all the dependencies required to work on the project, and the right versions at that
 
     when importing libraries, dotenv in my case, you can only import it in a file not being used on the front end (html), and the server is run with node
+
+    So, with node I can run a .js file, but what can I do with it?
+}
+
+3. Other libraries
+{
+    express {
+        First, the documentation: https://expressjs.com/en/5x/starter/installing/
+
+        What is express? => I guess like a back end library that helps with http requests and responses
+
+        I can use it to make different "routes" which are just the path the url takes like xyz.com/a or xyz.com/b
+    }
 }
